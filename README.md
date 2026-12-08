@@ -2,7 +2,7 @@
 <p align="center">
   <!-- Greeting & Headline -->
   <samp>
-    Hi, I'm Jacob Cohen</h1>
+    <h1>Hi, I'm Jacob Cohen</h1>
     <h3>Senior at Missouri State University</h3>
     <p>Studying Information Technology/Cybersecurity</p>
   </samp>
